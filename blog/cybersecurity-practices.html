@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essential Cybersecurity Practices for Modern Businesses | Conneural</title>
+    <meta name="description" content="Protect your business from digital threats with these essential cybersecurity practices. Learn about risk assessment, employee training, and advanced security measures.">
+    <meta name="keywords" content="cybersecurity, data protection, network security, business security, cyber threats, Conneural">
+    <meta name="author" content="Michael Brown">
+    <meta property="og:title" content="Essential Cybersecurity Practices for Modern Businesses | Conneural">
+    <meta property="og:description" content="Discover the critical cybersecurity practices every business should implement to protect against evolving digital threats and data breaches.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://readdy.ai/api/search-image?query=cybersecurity%20concept%2C%20digital%20protection%2C%20data%20security&width=1200&height=630&seq=cyber3&orientation=landscape">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.conneural.com/blog/cybersecurity-practices.html">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-pacifico { font-family: 'Pacifico', cursive; }
+        .prose {
+            max-width: 65ch;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        .prose h2 { 
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        .prose p {
+            margin-bottom: 1.25em;
+            color: #4b5563;
+        }
+        .prose ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            margin-bottom: 1.25em;
+        }
+        .prose li {
+            margin-bottom: 0.5em;
+        }
+        .blog-header {
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+        }
+        .security-tip {
+            background-color: #f0f9ff;
+            border-left: 4px solid #0ea5e9;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm fixed top-0 left-0 right-0 z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="../Home.html" class="flex items-center">
+                    <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-14">
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="../Home.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="../About-us.html" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+                    <div class="relative group">
+                        <a href="../Services.html" class="text-gray-700 hover:text-primary transition-colors flex items-center">
+                            Services
+                            <i class="ri-arrow-down-s-line ml-1"></i>
+                        </a>
+                        <!-- Dropdown menu -->
+                        <div class="absolute left-0 mt-2 w-56 bg-white rounded-md shadow-lg py-2 z-20 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="../Services.html#ai-ml" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">AI & Machine Learning</a>
+                            <a href="../Services.html#web-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Web Development</a>
+                            <a href="../Services.html#mobile-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mobile App Development</a>
+                            <a href="../Services.html#cloud" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Cloud Solutions</a>
+                            <a href="../Services.html#iot" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IoT Solutions</a>
+                            <a href="../Services.html#consulting" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IT Consulting</a>
+                        </div>
+                    </div>
+                    <a href="../Portfolio.html" class="text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+                    <a href="../Blog.html" class="text-primary font-medium">Blog</a>
+                    <a href="../Contact.html" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="../Contact.html" class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Get a Quote</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden mobile-menu-button p-2 rounded-md text-gray-700 hover:text-primary focus:outline-none">
+                    <i class="ri-menu-line text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center hidden mobile-menu">
+            <div class="absolute top-6 right-6">
+                <button class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors close-mobile-menu">
+                    <i class="ri-close-line ri-2x"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col items-center space-y-8 text-center">
+                <a href="../Home.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Home</a>
+                <a href="../About-us.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">About Us</a>
+                <div class="relative">
+                    <button class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors flex items-center mobile-services-toggle">
+                        Services
+                        <i class="ri-arrow-down-s-line ml-2"></i>
+                    </button>
+                    <div class="mt-4 space-y-4 mobile-services-menu hidden">
+                        <a href="../Services.html#ai-ml" class="block text-xl text-gray-600 hover:text-primary">AI & Machine Learning</a>
+                        <a href="../Services.html#web-dev" class="block text-xl text-gray-600 hover:text-primary">Web Development</a>
+                        <a href="../Services.html#mobile-dev" class="block text-xl text-gray-600 hover:text-primary">Mobile App Development</a>
+                        <a href="../Services.html#cloud" class="block text-xl text-gray-600 hover:text-primary">Cloud Solutions</a>
+                        <a href="../Services.html#iot" class="block text-xl text-gray-600 hover:text-primary">IoT Solutions</a>
+                        <a href="../Services.html#consulting" class="block text-xl text-gray-600 hover:text-primary">IT Consulting</a>
+                    </div>
+                </div>
+                <a href="../Portfolio.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Portfolio</a>
+                <a href="../Blog.html" class="text-2xl font-medium text-primary">Blog</a>
+                <a href="../Contact.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Contact</a>
+                <a href="../Contact.html" class="mt-6 bg-primary text-white px-6 py-3 !rounded-button font-medium hover:bg-blue-600 transition-colors w-full flex items-center justify-center">
+                            Get a Quote
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Header -->
+    <header class="blog-header py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-block px-4 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-4">
+                    Cybersecurity
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Essential Cybersecurity Practices for Modern Businesses</h1>
+                <div class="flex items-center justify-center space-x-6 text-gray-600">
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Brown" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-medium">Michael Brown</p>
+                            <p class="text-sm">Cybersecurity Expert</p>
+                        </div>
+                    </div>
+                    <div class="h-12 border-l border-gray-200"></div>
+                    <div class="text-left">
+                        <p class="text-sm">Published on</p>
+                        <p class="font-medium">July 24, 2025</p>
+                    </div>
+                    <div class="h-12 border-l border-gray-200"></div>
+                    <div class="text-left">
+                        <p class="text-sm">Reading time</p>
+                        <p class="font-medium">12 min read</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-16">
+        <article class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <!-- Featured Image -->
+                <div class="rounded-xl overflow-hidden mb-12 shadow-lg">
+                    <img src="../img/blog-img/cybersecurity_blog.png" 
+                         alt="Cybersecurity concept with digital lock" 
+                         class="w-full h-auto">
+                </div>
+
+                <!-- Article Content -->
+                <div class="prose">
+                    <p class="lead">In today's digital landscape, cybersecurity is no longer optional—it's a business imperative. With cyber threats becoming more sophisticated and frequent, organizations of all sizes must implement robust security measures to protect their data, systems, and reputation. This comprehensive guide outlines the essential cybersecurity practices every modern business should adopt.</p>
+
+                    <div class="security-tip">
+                        <strong>Quick Tip:</strong> The average cost of a data breach in 2025 is estimated at $4.45 million. Investing in cybersecurity measures can significantly reduce this risk.
+                    </div>
+
+                    <h2>1. Conduct Regular Risk Assessments</h2>
+                    <p>Understanding your organization's vulnerabilities is the first step toward effective cybersecurity:</p>
+                    
+                    <h3>Vulnerability Scanning</h3>
+                    <p>Regularly scan your network and systems for vulnerabilities using automated tools. This helps identify potential security gaps before attackers can exploit them.</p>
+                    
+                    <h3>Penetration Testing</h3>
+                    <p>Hire ethical hackers to simulate cyber attacks on your systems. This proactive approach helps identify weaknesses in your security posture.</p>
+
+                    <h2>2. Implement Strong Access Controls</h2>
+                    <p>Limit access to sensitive data and systems to authorized personnel only:</p>
+                    
+                    <h3>Principle of Least Privilege (PoLP)</h3>
+                    <p>Grant users the minimum level of access required to perform their job functions. This limits potential damage from compromised accounts.</p>
+                    
+                    <h3>Multi-Factor Authentication (MFA)</h3>
+                    <p>Require multiple forms of verification for accessing sensitive systems, such as a password plus a one-time code from an authenticator app.</p>
+
+                    <h2>3. Employee Training and Awareness</h2>
+                    <p>Human error remains one of the biggest security vulnerabilities:</p>
+                    
+                    <h3>Security Awareness Training</h3>
+                    <p>Conduct regular training sessions to educate employees about phishing, social engineering, and other common attack vectors.</p>
+                    
+                    <h3>Phishing Simulations</h3>
+                    <p>Test employees with simulated phishing emails to reinforce training and identify areas needing improvement.</p>
+
+                    <h2>4. Secure Your Network</h2>
+                    <p>Protect your network infrastructure from external and internal threats:</p>
+                    
+                    <h3>Firewalls and Intrusion Detection/Prevention Systems</h3>
+                    <p>Deploy robust firewalls and intrusion detection/prevention systems to monitor and control incoming and outgoing network traffic.</p>
+                    
+                    <h3>Network Segmentation</h3>
+                    <p>Divide your network into smaller segments to limit the spread of potential breaches and contain threats.</p>
+
+                    <h2>5. Data Protection and Encryption</h2>
+                    <p>Safeguard sensitive information from unauthorized access:</p>
+                    
+                    <h3>Data Encryption</h3>
+                    <p>Encrypt sensitive data both in transit and at rest using strong encryption algorithms.</p>
+                    
+                    <h3>Data Backup and Recovery</h3>
+                    <p>Implement a comprehensive backup strategy with regular testing to ensure data can be restored in case of a cyber incident.</p>
+
+                    <h2>6. Endpoint Security</h2>
+                    <p>Protect all devices connected to your network:</p>
+                    
+                    <h3>Antivirus and Anti-Malware</h3>
+                    <p>Deploy and regularly update antivirus and anti-malware solutions on all endpoints.</p>
+                    
+                    <h3>Mobile Device Management (MDM)</h3>
+                    <p>Implement MDM solutions to secure and manage mobile devices that access corporate data.</p>
+
+                    <h2>7. Incident Response Planning</h2>
+                    <p>Be prepared to respond effectively to security incidents:</p>
+                    
+                    <h3>Incident Response Plan</h3>
+                    <p>Develop and regularly update an incident response plan that outlines roles, responsibilities, and procedures for handling security breaches.</p>
+                    
+                    <h3>Regular Drills</h3>
+                    <p>Conduct regular incident response drills to ensure your team is prepared to handle real security incidents.</p>
+
+                    <h2>8. Third-Party Risk Management</h2>
+                    <p>Extend your security measures to vendors and partners:</p>
+                    
+                    <h3>Vendor Security Assessments</h3>
+                    <p>Evaluate the security practices of third-party vendors before granting them access to your systems or data.</p>
+                    
+                    <h3>Contractual Security Requirements</h3>
+                    <p>Include specific security requirements in contracts with vendors and service providers.</p>
+
+                    <h2>9. Stay Updated with Security Patches</h2>
+                    <p>Keep all systems and software up to date:</p>
+                    
+                    <h3>Patch Management</h3>
+                    <p>Implement a formal patch management process to ensure timely application of security updates.</p>
+                    
+                    <h3>End-of-Life Planning</h3>
+                    <p>Plan for the retirement of legacy systems that no longer receive security updates.</p>
+
+                    <h2>10. Compliance and Regulatory Requirements</h2>
+                    <p>Ensure adherence to relevant cybersecurity regulations:</p>
+                    
+                    <h3>Regulatory Compliance</h3>
+                    <p>Stay informed about and comply with relevant regulations such as GDPR, CCPA, HIPAA, or PCI-DSS, depending on your industry.</p>
+                    
+                    <h3>Regular Audits</h3>
+                    <p>Conduct regular security audits to ensure ongoing compliance with internal policies and external regulations.</p>
+
+                    <div class="security-tip">
+                        <strong>Remember:</strong> Cybersecurity is an ongoing process, not a one-time project. Regular reviews and updates to your security measures are essential to stay ahead of evolving threats.
+                    </div>
+
+                    <h2>Conclusion</h2>
+                    <p>Implementing these essential cybersecurity practices can significantly enhance your organization's security posture. Remember that cybersecurity is not just about technology—it's about people, processes, and technology working together to create a robust defense against cyber threats. By taking a proactive approach to cybersecurity, you can protect your business from potentially devastating breaches and build trust with your customers and partners.</p>
+                </div>
+
+                <!-- Author Bio -->
+                <div class="mt-16 pt-8 border-t border-gray-200">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Brown" class="w-20 h-20 rounded-full mb-4 md:mb-0 md:mr-6">
+                        <div class="text-center md:text-left">
+                            <h3 class="text-xl font-semibold text-gray-900">Michael Brown</h3>
+                            <p class="text-gray-600 mb-3">Cybersecurity Expert at Conneural</p>
+                            <p class="text-gray-700">With over 10 years of experience in cybersecurity, Michael specializes in helping organizations build robust security frameworks and respond to cyber threats. He holds multiple security certifications and regularly speaks at industry conferences.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Related Articles -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">You Might Also Like</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <a href="blockchain-applications.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/blockchain_blog.png" alt="Blockchain Applications" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">Blockchain Technology</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Beyond Cryptocurrency: Real-World Blockchain Applications</h3>
+                            <p class="text-gray-600 mb-4">Discover how blockchain technology is being used in supply chain, healthcare, and other industries beyond digital currencies.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 2 -->
+                <a href="cloud-computing-trends-2025.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/cloud_blog.png" alt="Cloud Computing Trends" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">Cloud Technology</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Top 10 Cloud Computing Trends in 2025</h3>
+                            <p class="text-gray-600 mb-4">Explore the latest developments in cloud technology and how they're shaping the future of business infrastructure.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 3 -->
+                <a href="ai-in-healthcare.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/ai_healthcare_blog.png" alt="AI in Healthcare" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">AI & Healthcare</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">AI in Healthcare: Revolutionizing Patient Care</h3>
+                            <p class="text-gray-600 mb-4">Discover how artificial intelligence is transforming diagnostics, treatment planning, and patient care in modern healthcare.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-gray-50 py-16 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Stay Secure with Our Latest Insights</h3>
+                <p class="text-gray-600 mb-6">Subscribe to our newsletter for the latest cybersecurity tips, threat intelligence, and technology trends.</p>
+                <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                    <input type="email" placeholder="Enter your email" class="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent flex-grow">
+                    <button type="submit" class="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="../Home.html" class="inline-block mb-6">
+                        <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-16">
+                    </a>
+                    <h3 class="text-lg font-semibold mb-4">CONNEURAL TECH LLP</h3>
+                    <p class="text-gray-400 mb-6">Empowering businesses through innovative technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/conneural/" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../Home.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="../About-us.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="../Services.html" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="../Portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="../Blog.html" class="text-primary hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="../Contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Our Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../services/ai-agents-development.html" class="text-gray-400 hover:text-white transition-colors">AI Agents Development</a></li>
+                        <li><a href="../services/generative-ai-solutions.html" class="text-gray-400 hover:text-white transition-colors">Generative AI Solutions</a></li>
+                        <li><a href="../services/ai-chatbot-development.html" class="text-gray-400 hover:text-white transition-colors">AI Chatbot Development</a></li>
+                        <li><a href="../services/mobile-app-development.html" class="text-gray-400 hover:text-white transition-colors">Mobile App Development</a></li>
+                        <li><a href="../services/website-development.html" class="text-gray-400 hover:text-white transition-colors">Website Development</a></li>
+                        <li><a href="../services/it-consulting.html" class="text-gray-400 hover:text-white transition-colors">IT Consulting & Strategy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">B-9, Star Trade Center,<br>Chamunda Circle, Borivali West,<br>Mumbai - 400092</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <a href="mailto:hi@conneural.ai" class="text-gray-400 hover:text-white transition-colors">hi@conneural.ai</a>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">+91 9321229260</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0"> 2025 Conneural.ai. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md opacity-0 invisible transition-all duration-300">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle functionality
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const closeMobileMenu = document.querySelector('.close-mobile-menu');
+        const mobileServicesToggle = document.querySelector('.mobile-services-toggle');
+        const mobileServicesMenu = document.querySelector('.mobile-services-menu');
+
+        // Function to close mobile menu
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = '';
+            if (mobileServicesMenu) mobileServicesMenu.classList.add('hidden');
+        }
+
+        // Toggle mobile menu
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        // Close mobile menu when clicking the close button
+        if (closeMobileMenu) {
+            closeMobileMenu.addEventListener('click', closeMenu);
+        }
+
+        // Toggle services submenu on mobile
+        if (mobileServicesToggle && mobileServicesMenu) {
+            mobileServicesToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mobileServicesMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (mobileMenu && !mobileMenu.contains(e.target) && mobileMenuButton && !mobileMenuButton.contains(e.target)) {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when pressing Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when clicking on a navigation link
+        const mobileNavLinks = document.querySelectorAll('.mobile-menu a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        if (backToTopButton) {
+            // Show/hide back to top button based on scroll position
+            const toggleBackToTopButton = () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                }
+            };
+
+            // Initial check
+            toggleBackToTopButton();
+
+            // Check on scroll
+            window.addEventListener('scroll', toggleBackToTopButton);
+
+            // Smooth scroll to top
+            backToTopButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Add smooth scrolling to all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    const headerOffset = 100;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add active class to current page in navigation
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentPage = window.location.pathname.split('/').pop() || 'Home.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage || 
+                    (currentPage.includes('blog') && linkHref.includes('Blog.html'))) {
+                    link.classList.add('text-primary', 'font-medium');
+                    link.classList.remove('text-gray-700', 'hover:text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# humanstxt.org/
+# The humans responsible & technology colophon
+
+# TEAM
+  <Your Name> -- Founder, Developer -- @yourtwitter
+  <Team Member Name> -- Role -- @twitter
+
+# THANKS
+  Name -- name@example.com
+
+# TECHNOLOGY COLOPHON
+  HTML5, CSS3, JavaScript, Tailwind CSS
+  PHP, MySQL
+  Apache/Nginx, Ubuntu Server
+
+# SITE
+  Last update: 2025/07/13
+  Language: English
+  Doctype: HTML5
+  Components: Remix Icons, Google Fonts
+  Software: Visual Studio Code, Git
+
+# NOTE
+  This file was automatically generated. Please update it with your team's information.

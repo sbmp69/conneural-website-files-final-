@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demystifying Convolutional Neural Networks: A Comprehensive Guide | Conneural.ai</title>
+    <meta name="description" content="A comprehensive guide to understanding Convolutional Neural Networks (CNNs), their architecture, applications in computer vision, and how they're transforming AI technology.">
+    <meta name="keywords" content="Convolutional Neural Networks, CNN, Deep Learning, Computer Vision, AI, Machine Learning, Image Recognition, Neural Networks">
+    <meta name="author" content="Dr. Sarah Kapoor">
+    <meta property="og:title" content="Demystifying Convolutional Neural Networks: A Comprehensive Guide">
+    <meta property="og:description" content="Explore how CNNs are revolutionizing computer vision and image recognition in modern AI applications.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://conneural.ai/images/cnn-og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.conneural.ai/blog/cnn-comprehensive-guide.html">
+    <link rel="icon" type="image/png" href="../img/conneural_logo/conneural.png">
+    <link rel="shortcut icon" href="../img/conneural_logo/conneural.png" type="image/png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#3b82f6',secondary:'#10b981'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}};</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body { font-family: 'Inter', sans-serif; }
+        .font-pacifico { font-family: 'Pacifico', cursive; }
+        .prose {
+            max-width: 65ch;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        .prose h2 { 
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        .prose p {
+            margin-bottom: 1.25em;
+            color: #4b5563;
+        }
+        .prose ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            margin-bottom: 1.25em;
+        }
+        .prose li {
+            margin-bottom: 0.5em;
+        }
+        .prose img {
+            border-radius: 0.5rem;
+            margin: 2rem 0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .prose pre {
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        .prose pre code {
+            background-color: transparent;
+            padding: 0;
+            color: inherit;
+            font-size: 0.9em;
+        }
+        .prose a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .prose a:hover {
+            text-decoration: underline;
+        }
+        .prose ul, .prose ol {
+            margin-bottom: 1.25em;
+            padding-left: 1.5em;
+        }
+        .prose li {
+            margin-bottom: 0.5em;
+        }
+        .article-header {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 4rem 1rem;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            color: #6b7280;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            margin-right: 1.5rem;
+        }
+        .article-meta i {
+            margin-right: 0.5rem;
+        }
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+        .article-tag {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="../Home.html" class="flex items-center">
+                <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-14">
+            </a>
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="../Home.html" class="text-gray-600 hover:text-primary transition-colors">Home</a>
+                <a href="../About-us.html" class="text-gray-600 hover:text-primary transition-colors">About Us</a>
+                <a href="../Services.html" class="text-gray-600 hover:text-primary transition-colors">Services</a>
+                <a href="../Portfolio.html" class="text-gray-600 hover:text-primary transition-colors">Portfolio</a>
+                <a href="../Blog.html" class="text-primary font-medium hover:text-primary transition-colors">Blog</a>
+                <a href="../Contact.html" class="text-gray-600 hover:text-primary transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="../Contact.html" class="hidden md:block bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Get a Quote</a>
+                <!-- Mobile menu button -->
+                <button class="md:hidden w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors mobile-menu-button">
+                    <i class="ri-menu-line ri-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Menu (Hidden by default) -->
+    <div class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center hidden mobile-menu">
+        <div class="absolute top-6 right-6">
+            <button class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors close-mobile-menu">
+                <i class="ri-close-line ri-2x"></i>
+            </button>
+        </div>
+        <div class="w-full max-w-xs mx-auto px-4">
+            <nav class="flex flex-col space-y-6">
+                <a href="../Home.html" class="flex items-center py-3 px-4 text-lg font-medium text-gray-800 hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-home-4-line mr-3 text-primary"></i> Home
+                </a>
+                <a href="../About-us.html" class="flex items-center py-3 px-4 text-lg font-medium text-gray-700 hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-information-line mr-3 text-gray-500"></i> About Us
+                </a>
+                <a href="../Services.html" class="flex items-center py-3 px-4 text-lg font-medium text-gray-700 hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-service-line mr-3 text-gray-500"></i> Services
+                </a>
+                <a href="../Portfolio.html" class="flex items-center py-3 px-4 text-lg font-medium text-gray-700 hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-briefcase-line mr-3 text-gray-500"></i> Portfolio
+                </a>
+                <a href="../Blog.html" class="flex items-center py-3 px-4 text-lg font-medium text-primary hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-article-line mr-3 text-primary"></i> Blog
+                </a>
+                <a href="../Contact.html" class="flex items-center py-3 px-4 text-lg font-medium text-gray-700 hover:bg-gray-50 rounded-lg transition-colors">
+                    <i class="ri-contacts-line mr-3 text-gray-500"></i> Contact
+                </a>
+                <a href="../Contact.html" class="mt-4 bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-blue-600 transition-colors flex items-center justify-center">
+                    Get a Quote
+                    <i class="ri-arrow-right-line ml-2"></i>
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Article Content -->
+    <div style="margin-top: 80px;">
+        <div class="article-header">
+            <div class="container mx-auto max-w-4xl px-4">
+                <div class="article-meta">
+                    <span><i class="ri-calendar-line"></i> July 15, 2025</span>
+                    <span><i class="ri-user-3-line"></i> Dr. Sarah Kapoor</span>
+                    <span><i class="ri-time-line"></i> 12 min read</span>
+                </div>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Demystifying Convolutional Neural Networks: A Comprehensive Guide</h1>
+                <p class="text-xl text-gray-600 max-w-3xl">Explore how CNNs are revolutionizing computer vision and image recognition in modern AI applications.</p>
+                <div class="article-tags">
+                    <span class="article-tag">#AI</span>
+                    <span class="article-tag">#MachineLearning</span>
+                    <span class="article-tag">#DeepLearning</span>
+                    <span class="article-tag">#ComputerVision</span>
+                    <span class="article-tag">#NeuralNetworks</span>
+                </div>
+            </div>
+        </div>
+
+        <main class="container mx-auto max-w-4xl px-4 py-12">
+            <article class="prose lg:prose-lg">
+                <img src="../img/blog-img/cnnblog.png" alt="Convolutional Neural Network Architecture" class="w-full h-auto rounded-lg shadow-lg">
+                
+                <section>
+                    <h2>Introduction to Convolutional Neural Networks</h2>
+                    <p>Convolutional Neural Networks (CNNs) have emerged as a revolutionary force in the field of artificial intelligence, particularly in computer vision. These specialized neural networks have transformed how machines interpret and understand visual information, achieving human-level performance in tasks like image classification, object detection, and facial recognition.</p>
+                    
+                    <p>At Conneural, we've leveraged CNNs in numerous projects, from medical imaging diagnostics to autonomous vehicle systems. In this comprehensive guide, we'll break down the fundamental concepts, architecture, and applications of CNNs, making this complex topic accessible to both technical and non-technical readers.</p>
+                </section>
+
+                <section>
+                    <h2>What Makes CNNs Special?</h2>
+                    <p>Unlike traditional neural networks that process input data as flat vectors, CNNs are specifically designed to work with grid-like data such as images. This architectural difference provides several advantages:</p>
+                    
+                    <ul>
+                        <li><strong>Local Connectivity:</strong> CNNs process small regions of the input image, allowing them to detect local patterns and features.</li>
+                        <li><strong>Parameter Sharing:</strong> The same filter/kernel is used across the entire image, significantly reducing the number of parameters.</li>
+                        <li><strong>Hierarchical Learning:</strong> CNNs learn increasingly complex features through multiple layers, from edges and textures to complex objects.</li>
+                        <li><strong>Spatial Invariance:</strong> They can recognize patterns regardless of their position in the image.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Core Components of CNNs</h2>
+                    
+                    <h3>1. Convolutional Layers</h3>
+                    <p>The building blocks of CNNs, these layers apply filters (kernels) to the input data to create feature maps. Each filter detects specific features like edges, colors, or textures.</p>
+                    
+                    <h3>2. Pooling Layers</h3>
+                    <p>These layers reduce the spatial dimensions of the feature maps, making the network more efficient and helping to prevent overfitting.</p>
+                    
+                    <h3>3. Activation Functions</h3>
+                    <p>Non-linear activation functions like ReLU (Rectified Linear Unit) introduce non-linearity to the model, enabling it to learn complex patterns.</p>
+                    
+                    <h3>4. Fully Connected Layers</h3>
+                    <p>At the end of the network, these layers connect every neuron from one layer to every neuron in the next layer to make the final predictions.</p>
+                </section>
+
+                <section>
+                    <h2>Popular CNN Architectures</h2>
+                    <p>Over the years, several CNN architectures have been developed, each with unique characteristics:</p>
+                    
+                    <ul>
+                        <li><strong>LeNet-5 (1998):</strong> One of the earliest successful CNNs, primarily used for handwritten digit recognition.</li>
+                        <li><strong>AlexNet (2012):</strong> Won the ImageNet competition and popularized deep learning in computer vision.</li>
+                        <li><strong>VGGNet (2014):</strong> Introduced the concept of using very small (3x3) convolution filters with deeper architectures.</li>
+                        <li><strong>ResNet (2015):</strong> Introduced skip connections to enable training of very deep networks (100+ layers).</li>
+                        <li><strong>EfficientNet (2019):</strong> Uses a compound scaling method to achieve state-of-the-art accuracy with fewer parameters.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Applications of CNNs</h2>
+                    <p>CNNs have found applications across various industries:</p>
+                    
+                    <ul>
+                        <li><strong>Healthcare:</strong> Medical image analysis, disease detection, and drug discovery.</li>
+                        <li><strong>Autonomous Vehicles:</strong> Object detection, lane detection, and traffic sign recognition.</li>
+                        <li><strong>Retail:</strong> Visual search, inventory management, and customer behavior analysis.</li>
+                        <li><strong>Agriculture:</strong> Crop monitoring, disease detection, and yield prediction using drone imagery.</li>
+                        <li><strong>Security:</strong> Facial recognition, anomaly detection, and surveillance systems.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Challenges and Limitations</h2>
+                    <p>While CNNs are powerful, they come with certain challenges:</p>
+                    
+                    <ul>
+                        <li><strong>Data Requirements:</strong> CNNs typically require large amounts of labeled training data.</li>
+                        <li><strong>Computational Resources:</strong> Training deep CNNs requires significant computational power.</li>
+                        <li><strong>Overfitting:</strong> Complex models may memorize training data rather than learning generalizable patterns.</li>
+                        <li><strong>Black Box Nature:</strong> Understanding why a CNN makes certain predictions can be challenging.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Conclusion</h2>
+                    <p>Convolutional Neural Networks have fundamentally transformed the field of computer vision and continue to be at the forefront of AI innovation. At Conneural, we're excited about the possibilities these technologies bring to various industries and are committed to developing cutting-edge solutions that leverage the power of CNNs.</p>
+                    
+                    <p>Whether you're looking to implement computer vision in your business or want to learn more about how AI can transform your industry, our team of experts is here to help. <a href="../Contact.html" class="text-primary font-medium">Get in touch</a> to discuss how we can bring the power of CNNs to your next project.</p>
+                </section>
+
+                <div class="mt-12 pt-8 border-t border-gray-200">
+                    <h3 class="text-xl font-semibold mb-4">About the Author</h3>
+                    <div class="flex items-start">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20female%20AI%20researcher%2C%20data%20scientist%2C%20professional%20headshot%2C%20tech%20industry&width=200&height=200&seq=auth1&orientation=square" alt="Dr. Sarah Kapoor" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-semibold text-lg">Dr. Sarah Kapoor</h4>
+                            <p class="text-gray-600 text-sm">Senior AI Researcher at Conneural</p>
+                            <p class="text-gray-700 mt-2">Dr. Kapoor specializes in computer vision and deep learning, with over 10 years of experience in developing AI solutions for healthcare, automotive, and retail industries.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <!-- Related Articles -->
+    <!-- Related Articles -->
+    <section class="bg-gray-50 py-16 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">You Might Also Like</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <a href="ai-in-healthcare.html" class="group">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full">
+                        <div class="h-48 overflow-hidden">
+                            <img src="../img/blog-img/ai_healthcare_blog.png" alt="AI in Healthcare" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-primary">Transforming Healthcare with AI</h3>
+                            <p class="text-gray-600 mb-4">Discover how artificial intelligence is reshaping diagnostics, treatment planning, and patient care in healthcare.</p>
+                            <span class="inline-flex items-center text-primary font-medium">
+                                Read Article
+                                <i class="ri-arrow-right-line ml-2"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 2 -->
+                <a href="blockchain-applications.html" class="group">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full">
+                        <div class="h-48 overflow-hidden">
+                            <img src="../img/blog-img/blockchain.png" alt="Blockchain Technology" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-primary">Blockchain Beyond Cryptocurrency</h3>
+                            <p class="text-gray-600 mb-4">Discover how blockchain is being used in supply chain, healthcare, and more.</p>
+                            <span class="inline-flex items-center text-primary font-medium">
+                                Read Article
+                                <i class="ri-arrow-right-line ml-2"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 3 -->
+                <a href="iot-smart-cities.html" class="group">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow h-full">
+                        <div class="h-48 overflow-hidden">
+                            <img src="../img/blog-img/iot_smartcity.jpg" alt="IoT Smart Cities" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-primary">The Future of IoT: Smart Cities</h3>
+                            <p class="text-gray-600 mb-4">How the Internet of Things is transforming urban living and creating smarter cities.</p>
+                            <span class="inline-flex items-center text-primary font-medium">
+                                Read Article
+                                <i class="ri-arrow-right-line ml-2"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4 text-center max-w-3xl">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Stay Updated with Our Latest Insights</h2>
+            <p class="text-blue-100 mb-8">Subscribe to our newsletter for the latest articles, case studies, and AI industry news.</p>
+            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                <input type="email" placeholder="Enter your email" class="flex-grow px-4 py-3 rounded-button text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-300">
+                <button type="submit" class="bg-white text-primary font-medium px-6 py-3 rounded-button hover:bg-blue-50 transition-colors whitespace-nowrap">Subscribe</button>
+            </form>
+            <p class="text-blue-100 text-sm mt-3">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="../Home.html" class="inline-block mb-6">
+                        <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-16">
+                    </a>
+                    <h3>CONNEURAL TECH LLP</h3>
+                    <p class="text-gray-400 mb-6">Empowering businesses through innovative technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/conneural/" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../Home.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="../About-us.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="../Services.html" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="../Portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="../Blog.html" class="text-primary hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="../Contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Our Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../services/ai-agents-development.html" class="text-gray-400 hover:text-white transition-colors">AI Agents Development</a></li>
+                        <li><a href="../services/generative-ai-solutions.html" class="text-gray-400 hover:text-white transition-colors">Generative AI Solutions</a></li>
+                        <li><a href="../services/ai-chatbot-development.html" class="text-gray-400 hover:text-white transition-colors">AI Chatbot Development</a></li>
+                        <li><a href="../services/mobile-app-development.html" class="text-gray-400 hover:text-white transition-colors">Mobile App Development</a></li>
+                        <li><a href="../services/website-development.html" class="text-gray-400 hover:text-white transition-colors">Website Development</a></li>
+                        <li><a href="../services/it-consulting.html" class="text-gray-400 hover:text-white transition-colors">IT Consulting & Strategy</a></li>
+                    </ul>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">B-9, Star Trade Center,<br>Chamunda Circle, Borivali West,<br>Mumbai - 400092</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">hi@conneural.ai</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">+91 9321229260</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0"> 2025 Conneural.ai. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md opacity-0 invisible transition-all duration-300">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuButton = document.querySelector('.mobile-menu-button');
+            const closeButton = document.querySelector('.close-mobile-menu');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            // Toggle mobile menu
+            function toggleMobileMenu() {
+                if (mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenu.classList.add('flex');
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenu.classList.remove('flex');
+                    document.body.style.overflow = '';
+                }
+            }
+            
+            // Event listeners
+            if (menuButton) {
+                menuButton.addEventListener('click', toggleMobileMenu);
+            }
+            
+            if (closeButton) {
+                closeButton.addEventListener('click', toggleMobileMenu);
+            }
+            
+            // Close menu when clicking outside
+            document.addEventListener('click', function(event) {
+                if (!mobileMenu.classList.contains('hidden') && 
+                    !event.target.closest('.mobile-menu') && 
+                    !event.target.closest('.mobile-menu-button')) {
+                    toggleMobileMenu();
+                }
+            });
+            
+            // Close menu when pressing Escape key
+            document.addEventListener('keydown', function(event) {
+                if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+            
+            // Close menu when clicking on a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', toggleMobileMenu);
+            });
+            
+            // Back to top button
+            const backToTopButton = document.getElementById('backToTop');
+            if (backToTopButton) {
+                window.addEventListener('scroll', function() {
+                    if (window.pageYOffset > 300) {
+                        backToTopButton.classList.remove('opacity-0', 'invisible');
+                        backToTopButton.classList.add('opacity-100', 'visible');
+                    } else {
+                        backToTopButton.classList.remove('opacity-100', 'visible');
+                        backToTopButton.classList.add('opacity-0', 'invisible');
+                    }
+                });
+                
+                backToTopButton.addEventListener('click', function() {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Top 10 Cloud Computing Trends in 2025: What Businesses Need to Know | Conneural.ai</title>
+    <meta name="description" content="Discover the top cloud computing trends in 2025 that are reshaping business technology. Learn about hybrid cloud, serverless computing, AI integration, and more to stay ahead in the digital transformation journey.">
+    <meta name="keywords" content="cloud computing trends 2025, hybrid cloud, serverless computing, AI in cloud, cloud security, multi-cloud strategy, edge computing, cloud native, Kubernetes, cloud cost optimization">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Robert Taylor">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://conneural.ai/blog/cloud-computing-trends-2025.html">
+    <meta property="og:title" content="Top 10 Cloud Computing Trends in 2025: What Businesses Need to Know">
+    <meta property="og:description" content="Discover the top cloud computing trends in 2025 that are reshaping business technology and digital transformation.">
+    <meta property="og:image" content="https://conneural.ai/images/cloud-computing-og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="../img/conneural_logo/conneural.png">
+    <link rel="shortcut icon" href="../img/conneural_logo/conneural.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#10b981'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.7; }
+        .prose {
+            max-width: 65ch;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        .prose h2, .prose h3, .prose h4 {
+            margin-top: 2em;
+            margin-bottom: 0.75em;
+            line-height: 1.3;
+        }
+        .prose p {
+            margin-bottom: 1.25em;
+            color: #374151;
+        }
+        .prose img {
+            border-radius: 0.5rem;
+            margin: 2rem 0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .prose pre {
+            background-color: #1e293b;
+            color: #f8fafc;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        .prose pre code {
+            background-color: transparent;
+            padding: 0;
+            color: inherit;
+            font-size: 0.9em;
+        }
+        .prose a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .prose a:hover {
+            text-decoration: underline;
+        }
+        .prose ul, .prose ol {
+            margin-bottom: 1.25em;
+            padding-left: 1.5em;
+        }
+        .prose li {
+            margin-bottom: 0.5em;
+        }
+        .trend-card {
+            background: #f8fafc;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 4px solid #3b82f6;
+        }
+        .trend-card h3 {
+            margin-top: 0 !important;
+            color: #1e40af;
+        }
+        .article-header {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 4rem 1rem;
+            margin-bottom: 3rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .article-meta {
+            display: flex;
+            align-items: center;
+            color: #6b7280;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+        }
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            margin-right: 1.5rem;
+        }
+        .article-meta i {
+            margin-right: 0.5rem;
+        }
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 2rem;
+        }
+        .article-tag {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="../Home.html" class="flex items-center">
+                    <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-14">
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="../Home.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="../About-us.html" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+                    <div class="relative group">
+                        <a href="../Services.html" class="text-gray-700 hover:text-primary transition-colors flex items-center">
+                            Services
+                            <i class="ri-arrow-down-s-line ml-1"></i>
+                        </a>
+                        <!-- Dropdown menu -->
+                        <div class="absolute left-0 mt-2 w-56 bg-white rounded-md shadow-lg py-2 z-20 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="../Services.html#ai-ml" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">AI & Machine Learning</a>
+                            <a href="../Services.html#web-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Web Development</a>
+                            <a href="../Services.html#mobile-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mobile App Development</a>
+                            <a href="../Services.html#cloud" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Cloud Solutions</a>
+                            <a href="../Services.html#iot" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IoT Solutions</a>
+                            <a href="../Services.html#consulting" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IT Consulting</a>
+                        </div>
+                    </div>
+                    <a href="../Portfolio.html" class="text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+                    <a href="../Blog.html" class="text-primary font-medium">Blog</a>
+                    <a href="../Contact.html" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="../Contact.html#contact-form" class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Get a Quote</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden mobile-menu-button p-2 rounded-md text-gray-700 hover:text-primary focus:outline-none">
+                    <i class="ri-menu-line text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center hidden mobile-menu">
+            <div class="absolute top-6 right-6">
+                <button class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors close-mobile-menu">
+                    <i class="ri-close-line ri-2x"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col items-center space-y-8 text-center">
+                <a href="../Home.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Home</a>
+                <a href="../About-us.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">About Us</a>
+                <div class="relative">
+                    <button class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors flex items-center mobile-services-toggle">
+                        Services
+                        <i class="ri-arrow-down-s-line ml-2"></i>
+                    </button>
+                    <div class="mt-4 space-y-4 mobile-services-menu hidden">
+                        <a href="../Services.html#ai-ml" class="block text-xl text-gray-600 hover:text-primary">AI & Machine Learning</a>
+                        <a href="../Services.html#web-dev" class="block text-xl text-gray-600 hover:text-primary">Web Development</a>
+                        <a href="../Services.html#mobile-dev" class="block text-xl text-gray-600 hover:text-primary">Mobile App Development</a>
+                        <a href="../Services.html#cloud" class="block text-xl text-gray-600 hover:text-primary">Cloud Solutions</a>
+                        <a href="../Services.html#iot" class="block text-xl text-gray-600 hover:text-primary">IoT Solutions</a>
+                        <a href="../Services.html#consulting" class="block text-xl text-gray-600 hover:text-primary">IT Consulting</a>
+                    </div>
+                </div>
+                <a href="../Portfolio.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Portfolio</a>
+                <a href="../Blog.html" class="text-2xl font-medium text-primary">Blog</a>
+                <a href="../Contact.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Contact</a>
+                <a href="../Contact.html" class="mt-6 bg-primary text-white px-6 py-3 !rounded-button font-medium hover:bg-blue-600 transition-colors w-full flex items-center justify-center">
+                            Get a Quote
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Article Content -->
+    <div style="margin-top: 80px;">
+        <div class="article-header">
+            <div class="container mx-auto max-w-4xl px-4">
+                <div class="article-meta">
+                    <span><i class="ri-calendar-line"></i> July 28, 2025</span>
+                    <span><i class="ri-user-3-line"></i> Robert Taylor</span>
+                    <span><i class="ri-time-line"></i> 15 min read</span>
+                </div>
+                <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Top 10 Cloud Computing Trends in 2025: What Businesses Need to Know</h1>
+                <p class="text-xl text-gray-600 max-w-3xl">Stay ahead of the curve with these game-changing cloud computing trends that are reshaping the business technology landscape.</p>
+                <div class="article-tags">
+                    <span class="article-tag">#CloudComputing</span>
+                    <span class="article-tag">#TechTrends</span>
+                    <span class="article-tag">#DigitalTransformation</span>
+                    <span class="article-tag">#CloudNative</span>
+                    <span class="article-tag">#HybridCloud</span>
+                </div>
+            </div>
+        </div>
+
+        <main class="container mx-auto max-w-4xl px-4 py-12">
+            <article class="prose lg:prose-lg">
+                <img src="../img/blog-img/cloud_blog.png" alt="Cloud Computing Trends 2025" class="w-full h-auto rounded-lg shadow-lg">
+                
+                <section>
+                    <h2>Introduction</h2>
+                    <p>As we move through 2025, cloud computing continues to evolve at a rapid pace, offering businesses unprecedented opportunities for innovation and growth. At Conneural, we've been at the forefront of helping organizations navigate these changes and leverage cloud technologies to achieve their business objectives.</p>
+                    <p>In this comprehensive guide, we'll explore the top 10 cloud computing trends that are shaping the industry in 2025 and beyond.</p>
+                </section>
+
+                <div class="trend-card">
+                    <h3>1. Hybrid and Multi-Cloud Strategies Become the Norm</h3>
+                    <p>Businesses are increasingly adopting hybrid and multi-cloud approaches to avoid vendor lock-in, improve resilience, and optimize costs. In 2025, we're seeing more sophisticated orchestration tools that make managing multiple cloud environments seamless.</p>
+                    <p><strong>Key benefits:</strong></p>
+                    <ul>
+                        <li>Improved disaster recovery and business continuity</li>
+                        <li>Better cost optimization across providers</li>
+                        <li>Increased flexibility and scalability</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <h3>2. AI and Machine Learning Integration</h3>
+                    <p>Cloud providers are increasingly integrating AI and ML capabilities directly into their platforms, making it easier for businesses to leverage these technologies without needing in-house expertise.</p>
+                    <p><strong>Applications include:</strong></p>
+                    <ul>
+                        <li>Automated resource allocation and optimization</li>
+                        <li>Predictive analytics for capacity planning</li>
+                        <li>Enhanced security through anomaly detection</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <h3>3. Edge Computing Growth</h3>
+                    <p>With the explosion of IoT devices and the need for real-time processing, edge computing is becoming increasingly important. Cloud providers are expanding their edge offerings to bring computing power closer to where data is generated.</p>
+                    <p><strong>Use cases:</strong></p>
+                    <ul>
+                        <li>Autonomous vehicles</li>
+                        <li>Smart cities infrastructure</li>
+                        <li>Industrial IoT applications</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <h3>4. Serverless Computing Matures</h3>
+                    <p>Serverless architectures continue to gain traction as they allow developers to focus on writing code without worrying about infrastructure management. In 2025, we're seeing more sophisticated serverless solutions with better performance and lower costs.</p>
+                </div>
+
+                <div class="trend-card">
+                    <h3>5. Enhanced Cloud Security Measures</h3>
+                    <p>As cyber threats evolve, so do cloud security measures. In 2025, we're seeing:</p>
+                    <ul>
+                        <li>Zero-trust security models becoming standard</li>
+                        <li>AI-powered threat detection</li>
+                        <li>Improved compliance automation</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <h3>6. Cloud-Native Technologies Dominate</h3>
+                    <p>Containers, Kubernetes, and microservices are becoming the de facto standard for modern application development, enabling greater agility and scalability.</p>
+                </div>
+
+                <div class="trend-card">
+                    <h3>7. Sustainable Cloud Computing</h3>
+                    <p>With increasing focus on environmental responsibility, cloud providers are investing in renewable energy and more efficient data centers to reduce their carbon footprint.</p>
+                </div>
+
+                <div class="trend-card">
+                    <h3>8. Quantum Computing as a Service (QCaaS)</h3>
+                    <p>While still in its early stages, quantum computing is becoming more accessible through cloud platforms, opening up new possibilities for complex problem-solving.</p>
+                </div>
+
+                <div class="trend-card">
+                    <h3>9. Cloud Cost Optimization Tools</h3>
+                    <p>As cloud spending grows, so does the need for better cost management. New tools are emerging to help businesses optimize their cloud spending without sacrificing performance.</p>
+                </div>
+
+                <div class="trend-card">
+                    <h3>10. Industry-Specific Cloud Solutions</h3>
+                    <p>Cloud providers are developing more specialized solutions tailored to specific industries like healthcare, finance, and manufacturing, with built-in compliance and security features.</p>
+                </div>
+
+                <section>
+                    <h2>How Conneural Can Help</h2>
+                    <p>Navigating the rapidly evolving cloud landscape can be challenging. At Conneural, we help businesses:</p>
+                    <ul>
+                        <li>Develop and implement cloud strategies aligned with business goals</li>
+                        <li>Migrate and modernize applications for the cloud</li>
+                        <li>Optimize cloud costs and performance</li>
+                        <li>Implement robust security and compliance measures</li>
+                    </ul>
+                    <p>Ready to leverage these cloud computing trends for your business? <a href="../Contact.html" class="text-primary font-medium">Contact our cloud experts</a> today to schedule a consultation.</p>
+                </section>
+
+                <div class="mt-12 pt-8 border-t border-gray-200">
+                    <h3 class="text-xl font-semibold mb-4">About the Author</h3>
+                    <div class="flex items-start">
+                        <img src="https://readdy.ai/api/search-image?query=professional%20cloud%20architect%2C%20technology%20consultant%2C%20business%20professional&width=200&height=200&seq=cloudauthor1&orientation=square" alt="Robert Taylor" class="w-16 h-16 rounded-full mr-4 object-cover">
+                        <div>
+                            <h4 class="font-semibold text-lg">Robert Taylor</h4>
+                            <p class="text-gray-600 text-sm">Cloud Solutions Architect at Conneural</p>
+                            <p class="text-gray-700 mt-2">With over 15 years of experience in cloud architecture and digital transformation, Robert helps businesses leverage cloud technologies to drive innovation and growth.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <!-- Related Articles -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">Related Articles</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <a href="ai-in-healthcare.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/ai_healthcare_blog.png" alt="AI in Healthcare" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">AI & Healthcare</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">AI in Healthcare: Revolutionizing Patient Care</h3>
+                            <p class="text-gray-600 mb-4">Explore how artificial intelligence is transforming diagnostics, treatment planning, and patient care in the healthcare industry.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read More <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 2 -->
+                <a href="cnn-comprehensive-guide.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/cnnblog.png" alt="CNN Guide" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">AI & Machine Learning</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Demystifying Convolutional Neural Networks</h3>
+                            <p class="text-gray-600 mb-4">A comprehensive guide to understanding CNNs and their applications in modern AI and medical imaging.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read More <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 3 -->
+                <a href="iot-smart-cities.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/iot_smartcity.jpg" alt="IoT Smart Cities" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">IoT & Smart Cities</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Building Smarter Cities with IoT Technology</h3>
+                            <p class="text-gray-600 mb-4">Discover how IoT is transforming urban living through smart infrastructure and connected devices.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read More <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="bg-primary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Stay Updated with Our Latest Insights</h2>
+            <p class="text-blue-100 max-w-2xl mx-auto mb-8">Subscribe to our newsletter for the latest updates on cloud computing and technology trends.</p>
+            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+                <input type="email" placeholder="Enter your email" class="flex-grow px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary text-gray-900">
+                <button type="submit" class="bg-white text-primary font-medium px-6 py-3 rounded-lg hover:bg-gray-100 transition-colors whitespace-nowrap">Subscribe</button>
+            </form>
+            <p class="text-sm text-blue-100 mt-4">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="../Home.html" class="inline-block mb-6">
+                        <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-16">
+                    </a>
+                    <h3 class="text-lg font-semibold mb-4">CONNEURAL TECH LLP</h3>
+                    <p class="text-gray-400 mb-6">Empowering businesses through innovative technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/conneural/" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../Home.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="../About-us.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="../Services.html" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="../Portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="../Blog.html" class="text-primary hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="../Contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Our Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../services/ai-agents-development.html" class="text-gray-400 hover:text-white transition-colors">AI Agents Development</a></li>
+                        <li><a href="../services/generative-ai-solutions.html" class="text-gray-400 hover:text-white transition-colors">Generative AI Solutions</a></li>
+                        <li><a href="../services/ai-chatbot-development.html" class="text-gray-400 hover:text-white transition-colors">AI Chatbot Development</a></li>
+                        <li><a href="../services/mobile-app-development.html" class="text-gray-400 hover:text-white transition-colors">Mobile App Development</a></li>
+                        <li><a href="../services/website-development.html" class="text-gray-400 hover:text-white transition-colors">Website Development</a></li>
+                        <li><a href="../services/it-consulting.html" class="text-gray-400 hover:text-white transition-colors">IT Consulting & Strategy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">B-9, Star Trade Center,<br>Chamunda Circle, Borivali West,<br>Mumbai - 400092</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <a href="mailto:hi@conneural.ai" class="text-gray-400 hover:text-white transition-colors">hi@conneural.ai</a>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">+91 9321229260</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0"> 2025 Conneural.ai. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md opacity-0 invisible transition-all duration-300">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const closeMobileMenu = document.querySelector('.close-mobile-menu');
+        const mobileServicesToggle = document.querySelector('.mobile-services-toggle');
+        const mobileServicesMenu = document.querySelector('.mobile-services-menu');
+
+        // Function to close mobile menu
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = '';
+            mobileServicesMenu.classList.add('hidden');
+        }
+
+        // Toggle mobile menu
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        // Close mobile menu when clicking the close button
+        if (closeMobileMenu) {
+            closeMobileMenu.addEventListener('click', closeMenu);
+        }
+
+        // Toggle services submenu on mobile
+        if (mobileServicesToggle && mobileServicesMenu) {
+            mobileServicesToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mobileServicesMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (mobileMenu && !mobileMenu.contains(e.target) && mobileMenuButton && !mobileMenuButton.contains(e.target)) {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when pressing Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when clicking on a navigation link
+        const mobileNavLinks = document.querySelectorAll('.mobile-menu a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        if (backToTopButton) {
+            // Show/hide back to top button based on scroll position
+            const toggleBackToTopButton = () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                }
+            };
+
+            // Initial check
+            toggleBackToTopButton();
+
+            // Check on scroll
+            window.addEventListener('scroll', toggleBackToTopButton);
+
+            // Smooth scroll to top
+            backToTopButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Add smooth scrolling to all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    const headerOffset = 100;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add active class to current page in navigation
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentPage = window.location.pathname.split('/').pop() || 'Home.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage || 
+                    (currentPage.includes('blog') && linkHref.includes('Blog.html'))) {
+                    link.classList.add('text-primary', 'font-medium');
+                    link.classList.remove('text-gray-700', 'hover:text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

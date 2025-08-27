@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Future of IoT: Smart Cities and Beyond | Conneural</title>
+    <meta name="description" content="Explore how IoT is transforming urban living and creating smarter, more efficient cities. Learn about the latest IoT applications in smart city development and future trends.">
+    <meta name="keywords" content="IoT, smart cities, Internet of Things, urban technology, smart infrastructure, connected devices, Conneural">
+    <meta name="author" content="Emily Chen">
+    <meta property="og:title" content="The Future of IoT: Smart Cities and Beyond | Conneural">
+    <meta property="og:description" content="Discover how IoT is revolutionizing urban living and creating smarter cities. Learn about the latest applications and future trends in smart city technology.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://readdy.ai/api/search-image?query=iot%20technology%2C%20smart%20cities%2C%20connected%20devices&width=1200&height=630&seq=smartcity1&orientation=landscape">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.conneural.com/blog/iot-smart-cities.html">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-pacifico { font-family: 'Pacifico', cursive; }
+        .prose {
+            max-width: 65ch;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        .prose h2 { 
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+        .prose p {
+            margin-bottom: 1.25em;
+            color: #4b5563;
+        }
+        .prose ul {
+            list-style-type: disc;
+            padding-left: 1.5rem;
+            margin-bottom: 1.25em;
+        }
+        .prose li {
+            margin-bottom: 0.5em;
+        }
+        .blog-header {
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="w-full bg-white shadow-sm fixed top-0 left-0 right-0 z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="../Home.html" class="flex items-center">
+                    <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-14">
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="../Home.html" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="../About-us.html" class="text-gray-700 hover:text-primary transition-colors">About Us</a>
+                    <div class="relative group">
+                        <a href="../Services.html" class="text-gray-700 hover:text-primary transition-colors flex items-center">
+                            Services
+                            <i class="ri-arrow-down-s-line ml-1"></i>
+                        </a>
+                        <!-- Dropdown menu -->
+                        <div class="absolute left-0 mt-2 w-56 bg-white rounded-md shadow-lg py-2 z-20 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="../Services.html#ai-ml" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">AI & Machine Learning</a>
+                            <a href="../Services.html#web-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Web Development</a>
+                            <a href="../Services.html#mobile-dev" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mobile App Development</a>
+                            <a href="../Services.html#cloud" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Cloud Solutions</a>
+                            <a href="../Services.html#iot" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IoT Solutions</a>
+                            <a href="../Services.html#consulting" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">IT Consulting</a>
+                        </div>
+                    </div>
+                    <a href="../Portfolio.html" class="text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+                    <a href="../Blog.html" class="text-primary font-medium">Blog</a>
+                    <a href="../Contact.html" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="../Contact.html" class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap">Get a Quote</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="md:hidden mobile-menu-button p-2 rounded-md text-gray-700 hover:text-primary focus:outline-none">
+                    <i class="ri-menu-line text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center hidden mobile-menu">
+            <div class="absolute top-6 right-6">
+                <button class="w-10 h-10 flex items-center justify-center text-gray-700 hover:text-primary transition-colors close-mobile-menu">
+                    <i class="ri-close-line ri-2x"></i>
+                </button>
+            </div>
+            <nav class="flex flex-col items-center space-y-8 text-center">
+                <a href="../Home.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Home</a>
+                <a href="../About-us.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">About Us</a>
+                <div class="relative">
+                    <button class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors flex items-center mobile-services-toggle">
+                        Services
+                        <i class="ri-arrow-down-s-line ml-2"></i>
+                    </button>
+                    <div class="mt-4 space-y-4 mobile-services-menu hidden">
+                        <a href="../Services.html#ai-ml" class="block text-xl text-gray-600 hover:text-primary">AI & Machine Learning</a>
+                        <a href="../Services.html#web-dev" class="block text-xl text-gray-600 hover:text-primary">Web Development</a>
+                        <a href="../Services.html#mobile-dev" class="block text-xl text-gray-600 hover:text-primary">Mobile App Development</a>
+                        <a href="../Services.html#cloud" class="block text-xl text-gray-600 hover:text-primary">Cloud Solutions</a>
+                        <a href="../Services.html#iot" class="block text-xl text-gray-600 hover:text-primary">IoT Solutions</a>
+                        <a href="../Services.html#consulting" class="block text-xl text-gray-600 hover:text-primary">IT Consulting</a>
+                    </div>
+                </div>
+                <a href="../Portfolio.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Portfolio</a>
+                <a href="../Blog.html" class="text-2xl font-medium text-primary">Blog</a>
+                <a href="../Contact.html" class="text-2xl font-medium text-gray-800 hover:text-primary transition-colors">Contact</a>
+                <a href="../Contact.html" class="mt-6 bg-primary text-white px-6 py-3 !rounded-button font-medium hover:bg-blue-600 transition-colors w-full flex items-center justify-center">
+                            Get a Quote
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Header -->
+    <header class="blog-header py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="inline-block px-4 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full mb-4">
+                    Internet of Things
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">The Future of IoT: Smart Cities and Beyond</h1>
+                <div class="flex items-center justify-center space-x-6 text-gray-600">
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Emily Chen" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-medium">Emily Chen</p>
+                            <p class="text-sm">IoT Solutions Architect</p>
+                        </div>
+                    </div>
+                    <div class="h-12 border-l border-gray-200"></div>
+                    <div class="text-left">
+                        <p class="text-sm">Published on</p>
+                        <p class="font-medium">July 26, 2025</p>
+                    </div>
+                    <div class="h-12 border-l border-gray-200"></div>
+                    <div class="text-left">
+                        <p class="text-sm">Reading time</p>
+                        <p class="font-medium">8 min read</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-16">
+        <article class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <!-- Featured Image -->
+                <div class="rounded-xl overflow-hidden mb-12 shadow-lg">
+                    <img src="../img/blog-img/iot_smart_city_blog.jpg" 
+                         alt="Smart city with IoT technology" 
+                         class="w-full h-auto">
+                </div>
+
+                <!-- Article Content -->
+                <div class="prose">
+                    <p class="lead">The Internet of Things (IoT) is no longer a futuristic concept—it's transforming urban landscapes into intelligent, connected ecosystems. As cities worldwide face growing populations and infrastructure challenges, IoT emerges as a powerful solution to create more efficient, sustainable, and livable urban environments.</p>
+
+                    <h2>What Makes a City "Smart"?</h2>
+                    <p>A smart city leverages IoT technology to collect and analyze data from connected devices, enabling better decision-making and resource management. Key components include:</p>
+                    
+                    <ul>
+                        <li><strong>Connected Infrastructure:</strong> Sensors embedded in roads, buildings, and utilities monitor conditions in real-time.</li>
+                        <li><strong>Data Analytics:</strong> Advanced algorithms process vast amounts of data to optimize city operations.</li>
+                        <li><strong>Citizen Engagement:</strong> Mobile apps and digital platforms keep residents informed and involved.</li>
+                        <li><strong>Sustainability:</strong> Smart energy grids and waste management reduce environmental impact.</li>
+                    </ul>
+
+                    <h2>IoT Applications in Smart Cities</h2>
+                    
+                    <h3>1. Intelligent Traffic Management</h3>
+                    <p>IoT-enabled traffic lights and sensors optimize traffic flow, reduce congestion, and improve emergency response times. In Barcelona, smart traffic lights have reduced travel times by 21% and emissions by 20%.</p>
+                    
+                    <h3>2. Smart Energy Grids</h3>
+                    <p>Connected sensors monitor energy consumption patterns, allowing for dynamic pricing and better load management. Amsterdam's smart grid project has helped reduce energy consumption by 14% across participating households.</p>
+                    
+                    <h3>3. Waste Management</h3>
+                    <p>Smart bins with fill-level sensors optimize collection routes, reducing fuel consumption and operational costs. Seoul's smart waste management system has decreased collection costs by 83%.</p>
+                    
+                    <h3>4. Public Safety</h3>
+                    <p>Connected cameras and environmental sensors enhance public safety by detecting accidents, monitoring air quality, and predicting potential hazards. Chicago's Array of Things project collects real-time data on the city's environment and infrastructure.</p>
+
+                    <h2>Challenges in Implementing Smart City IoT</h2>
+                    <p>While the benefits are clear, cities face several challenges in IoT implementation:</p>
+                    
+                    <ul>
+                        <li><strong>Data Privacy:</strong> Balancing data collection with citizen privacy rights.</li>
+                        <li><strong>Cybersecurity:</strong> Protecting critical infrastructure from cyber threats.</li>
+                        <li><strong>Interoperability:</strong> Ensuring different IoT systems can communicate effectively.</li>
+                        <li><strong>Infrastructure Costs:</strong> Significant upfront investment required for deployment.</li>
+                    </ul>
+
+                    <h2>The Future of Smart Cities</h2>
+                    <p>As 5G networks expand and AI becomes more sophisticated, we can expect even more advanced IoT applications:</p>
+                    
+                    <ul>
+                        <li><strong>Autonomous Vehicles:</strong> Self-driving cars communicating with traffic systems and each other.</li>
+                        <li><strong>Predictive Maintenance:</strong> AI predicting infrastructure failures before they occur.</li>
+                        <li><strong>Personalized Urban Services:</strong> Hyper-local services tailored to individual needs and preferences.</li>
+                        <li><strong>Digital Twins:</strong> Virtual replicas of cities for simulation and planning.</li>
+                    </ul>
+
+                    <h2>Conclusion</h2>
+                    <p>The integration of IoT in urban development represents a fundamental shift in how we design, build, and manage cities. While challenges remain, the potential benefits—from reduced environmental impact to improved quality of life—make smart city initiatives a critical component of our urban future. As technology continues to evolve, the cities of tomorrow will be more connected, efficient, and responsive than ever before.</p>
+                </div>
+
+                <!-- Author Bio -->
+                <div class="mt-16 pt-8 border-t border-gray-200">
+                    <div class="flex flex-col md:flex-row items-center">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Emily Chen" class="w-20 h-20 rounded-full mb-4 md:mb-0 md:mr-6">
+                        <div class="text-center md:text-left">
+                            <h3 class="text-xl font-semibold text-gray-900">Emily Chen</h3>
+                            <p class="text-gray-600 mb-3">IoT Solutions Architect at Conneural</p>
+                            <p class="text-gray-700">Emily specializes in designing and implementing IoT solutions for smart cities. With over 8 years of experience in urban technology, she helps municipalities leverage connected devices to create more sustainable and efficient urban environments.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <!-- Related Articles -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">You Might Also Like</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <a href="ai-in-healthcare.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/ai_healthcare_blog.png" alt="AI in Healthcare" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">AI & Healthcare</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">AI in Healthcare: Revolutionizing Patient Care</h3>
+                            <p class="text-gray-600 mb-4">Discover how artificial intelligence is transforming diagnostics, treatment planning, and patient care in modern healthcare.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 2 -->
+                <a href="cnn-comprehensive-guide.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/cnnblog.png" alt="CNN Guide" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">AI & Machine Learning</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Demystifying Convolutional Neural Networks</h3>
+                            <p class="text-gray-600 mb-4">A comprehensive guide to understanding CNNs and their applications in modern AI and computer vision.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Article 3 -->
+                <a href="blockchain-applications.html" class="block group">
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300 h-full">
+                        <img src="../img/blog-img/blockchain.png" alt="Blockchain Applications" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <span class="text-sm text-primary font-medium">Blockchain Technology</span>
+                            <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-primary transition-colors">Beyond Cryptocurrency: Real-World Blockchain Applications</h3>
+                            <p class="text-gray-600 mb-4">Exploring how blockchain technology is being used in supply chain, healthcare, and other industries beyond digital currencies.</p>
+                            <span class="text-primary font-medium inline-flex items-center">Read Article <i class="ri-arrow-right-line ml-1"></i></span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-gray-50 py-16 border-t border-gray-200">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h3 class="text-2xl font-bold text-gray-900 mb-4">Stay Updated with Our Latest Insights</h3>
+                <p class="text-gray-600 mb-6">Subscribe to our newsletter for the latest articles, case studies, and technology trends.</p>
+                <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                    <input type="email" placeholder="Enter your email" class="px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent flex-grow">
+                    <button type="submit" class="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="../Home.html" class="inline-block mb-6">
+                        <img src="../img/conneural_logo/conneurallogooneline.png" alt="Conneural Logo" class="h-12 md:h-16">
+                    </a>
+                    <h3 class="text-lg font-semibold mb-4">CONNEURAL TECH LLP</h3>
+                    <p class="text-gray-400 mb-6">Empowering businesses through innovative technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/conneural/" target="_blank" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../Home.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="../About-us.html" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="../Services.html" class="text-gray-400 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="../Portfolio.html" class="text-gray-400 hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="../Blog.html" class="text-primary hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="../Contact.html" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Our Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="../services/ai-agents-development.html" class="text-gray-400 hover:text-white transition-colors">AI Agents Development</a></li>
+                        <li><a href="../services/generative-ai-solutions.html" class="text-gray-400 hover:text-white transition-colors">Generative AI Solutions</a></li>
+                        <li><a href="../services/ai-chatbot-development.html" class="text-gray-400 hover:text-white transition-colors">AI Chatbot Development</a></li>
+                        <li><a href="../services/mobile-app-development.html" class="text-gray-400 hover:text-white transition-colors">Mobile App Development</a></li>
+                        <li><a href="../services/website-development.html" class="text-gray-400 hover:text-white transition-colors">Website Development</a></li>
+                        <li><a href="../services/it-consulting.html" class="text-gray-400 hover:text-white transition-colors">IT Consulting & Strategy</a></li>
+                    </ul>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Contact Info</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">B-9, Star Trade Center,<br>Chamunda Circle, Borivali West,<br>Mumbai - 400092</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <a href="mailto:hi@conneural.ai" class="text-gray-400 hover:text-white transition-colors">hi@conneural.ai</a>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">+91 9321229260</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0"> 2025 Conneural.ai. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Terms of Service</a>
+                    <a href="#" class="text-gray-400 hover:text-white text-sm transition-colors">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-primary text-white w-12 h-12 rounded-full flex items-center justify-center shadow-md opacity-0 invisible transition-all duration-300">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle functionality
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const closeMobileMenu = document.querySelector('.close-mobile-menu');
+        const mobileServicesToggle = document.querySelector('.mobile-services-toggle');
+        const mobileServicesMenu = document.querySelector('.mobile-services-menu');
+
+        // Function to close mobile menu
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            document.body.style.overflow = '';
+            if (mobileServicesMenu) mobileServicesMenu.classList.add('hidden');
+        }
+
+        // Toggle mobile menu
+        if (mobileMenuButton) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        // Close mobile menu when clicking the close button
+        if (closeMobileMenu) {
+            closeMobileMenu.addEventListener('click', closeMenu);
+        }
+
+        // Toggle services submenu on mobile
+        if (mobileServicesToggle && mobileServicesMenu) {
+            mobileServicesToggle.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mobileServicesMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (mobileMenu && !mobileMenu.contains(e.target) && mobileMenuButton && !mobileMenuButton.contains(e.target)) {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when pressing Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMenu();
+            }
+        });
+
+        // Close mobile menu when clicking on a navigation link
+        const mobileNavLinks = document.querySelectorAll('.mobile-menu a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        if (backToTopButton) {
+            // Show/hide back to top button based on scroll position
+            const toggleBackToTopButton = () => {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.remove('opacity-0', 'invisible');
+                    backToTopButton.classList.add('opacity-100', 'visible');
+                } else {
+                    backToTopButton.classList.remove('opacity-100', 'visible');
+                    backToTopButton.classList.add('opacity-0', 'invisible');
+                }
+            };
+
+            // Initial check
+            toggleBackToTopButton();
+
+            // Check on scroll
+            window.addEventListener('scroll', toggleBackToTopButton);
+
+            // Smooth scroll to top
+            backToTopButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Add smooth scrolling to all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    const headerOffset = 100;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add active class to current page in navigation
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentPage = window.location.pathname.split('/').pop() || 'Home.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const linkHref = link.getAttribute('href');
+                if (linkHref === currentPage || 
+                    (currentPage.includes('blog') && linkHref.includes('Blog.html'))) {
+                    link.classList.add('text-primary', 'font-medium');
+                    link.classList.remove('text-gray-700', 'hover:text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

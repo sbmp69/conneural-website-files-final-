@@ -1,0 +1,58 @@
+# robots.txt for Conneural Technologies
+# Last Updated: 2025-07-13
+
+# Global directives for all crawlers
+User-agent: *
+Allow: /$
+Allow: /Home.html
+Allow: /About-us.html
+Allow: /Services.html
+Allow: /Portfolio.html
+Allow: /Blog.html
+Allow: /Contact.html
+Allow: /privacy-policy.html
+Allow: /terms-of-service.html
+Allow: /blog/
+Allow: /blog/*.html
+
+# Disallow admin and system directories
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /cgi-bin/
+Disallow: /search/
+Disallow: /*.php$
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*?*
+Disallow: /*.pdf$
+
+# Sitemap location
+Sitemap: https://conneural.ai/sitemap.xml
+
+# Crawl-delay: 10  # Uncomment if needed to reduce server load
+
+# Special directives for specific search engines
+# Googlebot specific directives
+User-agent: Googlebot
+Allow: /*.html$
+Allow: /*.xml$
+Allow: /sitemap.xml
+Allow: /sitemap_news.xml
+
+# Bingbot specific directives
+User-agent: bingbot
+Crawl-delay: 10
+
+# Baidu Spider
+User-agent: Baiduspider
+Disallow: /
+
+# Yandex Bot
+User-agent: YandexBot
+Crawl-delay: 20
+
+# Host directive (helps with international targeting)
+Host: https://conneural.ai
+
+# Clean-param: ref /search/
